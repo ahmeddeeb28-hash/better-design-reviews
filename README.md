@@ -1,4 +1,4 @@
-![Fewer comments. Better reviews. A free Claude skill that shows where every design comment comes from, and why it matters.](images/cover.png)
+![Fewer comments. Better reviews. Six tangled cables pass through a comb and come out as four straight ones, tagged The ticket, The guideline, Team decision and No source yet. The last one is not plugged in.](images/cover.gif)
 
 # Better design reviews
 
@@ -125,5 +125,11 @@ examples/                        real outputs on made-up cases
 images/                          the pictures on this page
 page/index.html                  a simple page for sharing the skill
 ```
+
+## What's new in 1.1
+
+- Ask for two things at once, like "sort these comments and check the screen", and you get one answer without repeats.
+- If a comment goes against a requirement, the skill says which one, and who could change it.
+- Before you save a decision, it checks it against the task too.
 
 Made by Ahmed Deeb, [@deeblab](https://x.com/deeblab)
